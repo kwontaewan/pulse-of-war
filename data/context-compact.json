@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T15:03:14.657171+00:00",
+  "generatedAt": "2026-12-06T15:03:10.528356+00:00",
   "conflictCount": 26,
   "conflictsWithImpact": [
     {
@@ -601,23 +601,23 @@
     {
       "ticker": "BTC-USD",
       "name": "Bitcoin",
-      "price": "$42,612",
-      "dod": -6.2,
-      "mom": -33.6,
-      "ytdReturn": -52.0,
+      "price": "$45,869",
+      "dod": 6.6,
+      "mom": -29.8,
+      "ytdReturn": -48.3,
       "weekHigh52": 97860.6,
-      "weekLow52": 41185.41,
+      "weekLow52": 40863.93,
       "sector": "crypto"
     },
     {
       "ticker": "ETH-USD",
       "name": "Ethereum",
-      "price": "$1,296",
-      "dod": -8.3,
-      "mom": -26.7,
-      "ytdReturn": -56.8,
+      "price": "$1,423",
+      "dod": 7.2,
+      "mom": -22.5,
+      "ytdReturn": -52.6,
       "weekHigh52": 3446.62,
-      "weekLow52": 1262.9,
+      "weekLow52": 1245.52,
       "sector": "crypto"
     },
     {
