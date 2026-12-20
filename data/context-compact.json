@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T11:23:11.475251+00:00",
+  "generatedAt": "2026-12-20T11:29:54.089962+00:00",
   "conflictCount": 26,
   "conflictsWithImpact": [
     {
@@ -397,7 +397,7 @@
       "mom": 4.6,
       "ytdReturn": 23.9,
       "weekHigh52": 692.0,
-      "weekLow52": 464.88,
+      "weekLow52": 474.96,
       "sector": "defense"
     },
     {
@@ -441,7 +441,7 @@
       "mom": 21.4,
       "ytdReturn": 43.7,
       "weekHigh52": 1016.06,
-      "weekLow52": 540.24,
+      "weekLow52": 560.58,
       "sector": "defense"
     },
     {
@@ -463,7 +463,7 @@
       "mom": -3.9,
       "ytdReturn": 29.1,
       "weekHigh52": 188.5,
-      "weekLow52": 115.96,
+      "weekLow52": 117.34,
       "sector": "energy"
     },
     {
@@ -474,7 +474,7 @@
       "mom": -2.6,
       "ytdReturn": 33.3,
       "weekHigh52": 236.48,
-      "weekLow52": 147.19,
+      "weekLow52": 148.7,
       "sector": "energy"
     },
     {
@@ -496,7 +496,7 @@
       "mom": 17.5,
       "ytdReturn": 65.8,
       "weekHigh52": 32.93,
-      "weekLow52": 19.0,
+      "weekLow52": 19.3,
       "sector": "shipping"
     },
     {
@@ -601,10 +601,10 @@
     {
       "ticker": "BTC-USD",
       "name": "Bitcoin",
-      "price": "$47,162",
-      "dod": 3.2,
-      "mom": -20.5,
-      "ytdReturn": -46.9,
+      "price": "$46,465",
+      "dod": -1.2,
+      "mom": -22.5,
+      "ytdReturn": -47.6,
       "weekHigh52": 97860.6,
       "weekLow52": 40863.93,
       "sector": "crypto"
@@ -612,10 +612,10 @@
     {
       "ticker": "ETH-USD",
       "name": "Ethereum",
-      "price": "$1,567",
-      "dod": 3.5,
-      "mom": -4.8,
-      "ytdReturn": -47.8,
+      "price": "$1,548",
+      "dod": -0.9,
+      "mom": -6.4,
+      "ytdReturn": -48.4,
       "weekHigh52": 3397.9,
       "weekLow52": 1245.52,
       "sector": "crypto"
