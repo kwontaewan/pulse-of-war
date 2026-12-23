@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T13:21:02.281243+00:00",
+  "generatedAt": "2026-12-23T12:59:14.220089+00:00",
   "conflictCount": 26,
   "conflictsWithImpact": [
     {
@@ -392,10 +392,10 @@
     {
       "ticker": "LMT",
       "name": "Lockheed Martin",
-      "price": "$610",
-      "dod": 1.4,
-      "mom": 7.3,
-      "ytdReturn": 25.6,
+      "price": "$615",
+      "dod": 0.8,
+      "mom": NaN,
+      "ytdReturn": NaN,
       "weekHigh52": 692.0,
       "weekLow52": 476.54,
       "sector": "defense"
@@ -403,10 +403,10 @@
     {
       "ticker": "RTX",
       "name": "RTX Corp",
-      "price": "$205",
-      "dod": 1.8,
-      "mom": 6.6,
-      "ytdReturn": 11.3,
+      "price": "$207",
+      "dod": 0.7,
+      "mom": NaN,
+      "ytdReturn": NaN,
       "weekHigh52": 226.88,
       "weekLow52": 170.78,
       "sector": "defense"
@@ -414,10 +414,10 @@
     {
       "ticker": "RHMT.ME",
       "name": "Rheinmetall",
-      "price": "€794",
-      "dod": 0.4,
-      "mom": 9.5,
-      "ytdReturn": -49.9,
+      "price": "€812",
+      "dod": 2.0,
+      "mom": 10.6,
+      "ytdReturn": -48.8,
       "weekHigh52": 1966.0,
       "weekLow52": 692.3,
       "sector": "defense"
@@ -425,10 +425,10 @@
     {
       "ticker": "NOC",
       "name": "Northrop Grumman",
-      "price": "$567",
-      "dod": 1.1,
-      "mom": 5.0,
-      "ytdReturn": -1.6,
+      "price": "$577",
+      "dod": 1.9,
+      "mom": NaN,
+      "ytdReturn": NaN,
       "weekHigh52": 774.0,
       "weekLow52": 470.06,
       "sector": "defense"
@@ -436,10 +436,10 @@
     {
       "ticker": "ESLT",
       "name": "Elbit Systems",
-      "price": "$857",
-      "dod": 1.2,
-      "mom": 25.8,
-      "ytdReturn": 45.5,
+      "price": "$847",
+      "dod": -1.1,
+      "mom": NaN,
+      "ytdReturn": NaN,
       "weekHigh52": 1016.06,
       "weekLow52": 560.58,
       "sector": "defense"
@@ -447,10 +447,10 @@
     {
       "ticker": "ITA",
       "name": "iShares Aerospace & Defense ETF",
-      "price": "$74.67",
-      "dod": 1.9,
-      "mom": 9.6,
-      "ytdReturn": 1.3,
+      "price": "$74.33",
+      "dod": -0.5,
+      "mom": NaN,
+      "ytdReturn": NaN,
       "weekHigh52": 85.53,
       "weekLow52": 65.79,
       "sector": "defense"
@@ -458,10 +458,10 @@
     {
       "ticker": "XOM",
       "name": "Exxon Mobil",
-      "price": "$156",
-      "dod": 1.0,
-      "mom": -1.9,
-      "ytdReturn": 30.5,
+      "price": "$159",
+      "dod": 1.8,
+      "mom": NaN,
+      "ytdReturn": NaN,
       "weekHigh52": 188.5,
       "weekLow52": 118.27,
       "sector": "energy"
@@ -469,10 +469,10 @@
     {
       "ticker": "CVX",
       "name": "Chevron",
-      "price": "$204",
-      "dod": 1.9,
-      "mom": -1.1,
-      "ytdReturn": 35.8,
+      "price": "$208",
+      "dod": 2.0,
+      "mom": NaN,
+      "ytdReturn": NaN,
       "weekHigh52": 236.48,
       "weekLow52": 149.65,
       "sector": "energy"
@@ -480,10 +480,10 @@
     {
       "ticker": "OXY",
       "name": "Occidental Petroleum",
-      "price": "$50.98",
-      "dod": 1.7,
-      "mom": -4.8,
-      "ytdReturn": 22.6,
+      "price": "$52.37",
+      "dod": 2.7,
+      "mom": NaN,
+      "ytdReturn": NaN,
       "weekHigh52": 67.45,
       "weekLow52": 39.45,
       "sector": "energy"
@@ -491,21 +491,21 @@
     {
       "ticker": "ZIM",
       "name": "ZIM Shipping",
-      "price": "$33.12",
-      "dod": 0.9,
-      "mom": 19.7,
-      "ytdReturn": 67.2,
-      "weekHigh52": 33.13,
+      "price": "$33.60",
+      "dod": 1.4,
+      "mom": NaN,
+      "ytdReturn": NaN,
+      "weekHigh52": 33.63,
       "weekLow52": 20.07,
       "sector": "shipping"
     },
     {
       "ticker": "GLD",
       "name": "SPDR Gold Trust",
-      "price": "$331",
-      "dod": -0.8,
-      "mom": -1.2,
-      "ytdReturn": -16.8,
+      "price": "$330",
+      "dod": -0.5,
+      "mom": NaN,
+      "ytdReturn": NaN,
       "weekHigh52": 509.7,
       "weekLow52": 313.96,
       "sector": "commodity"
@@ -513,10 +513,10 @@
     {
       "ticker": "CRWD",
       "name": "CrowdStrike",
-      "price": "$256",
-      "dod": 0.4,
-      "mom": 5.2,
-      "ytdReturn": 125.9,
+      "price": "$253",
+      "dod": -1.0,
+      "mom": NaN,
+      "ytdReturn": NaN,
       "weekHigh52": 286.99,
       "weekLow52": 85.68,
       "sector": "cyber"
@@ -525,9 +525,9 @@
       "ticker": "PANW",
       "name": "Palo Alto Networks",
       "price": "$493",
-      "dod": 1.2,
-      "mom": 36.4,
-      "ytdReturn": 175.0,
+      "dod": -0.1,
+      "mom": NaN,
+      "ytdReturn": NaN,
       "weekHigh52": 503.5,
       "weekLow52": 139.57,
       "sector": "cyber"
@@ -535,10 +535,10 @@
     {
       "ticker": "AXON",
       "name": "Axon Enterprise",
-      "price": "$446",
-      "dod": 1.1,
-      "mom": 45.2,
-      "ytdReturn": -20.9,
+      "price": "$432",
+      "dod": -3.1,
+      "mom": NaN,
+      "ytdReturn": NaN,
       "weekHigh52": 665.07,
       "weekLow52": 289.69,
       "sector": "security"
@@ -546,10 +546,10 @@
     {
       "ticker": "012450.KS",
       "name": "Hanwha Aerospace",
-      "price": "₩726,000",
-      "dod": 3.9,
-      "mom": 26.3,
-      "ytdReturn": -23.3,
+      "price": "₩742,000",
+      "dod": 2.2,
+      "mom": 18.2,
+      "ytdReturn": -21.6,
       "weekHigh52": 1655000.0,
       "weekLow52": 567000.0,
       "sector": "kr-defense"
@@ -557,10 +557,10 @@
     {
       "ticker": "079550.KS",
       "name": "LIG Nex1",
-      "price": "₩430,000",
-      "dod": 2.7,
-      "mom": 28.2,
-      "ytdReturn": -1.7,
+      "price": "₩437,000",
+      "dod": 1.6,
+      "mom": 19.4,
+      "ytdReturn": -0.1,
       "weekHigh52": 1118000.0,
       "weekLow52": 280000.0,
       "sector": "kr-defense"
@@ -568,10 +568,10 @@
     {
       "ticker": "064350.KS",
       "name": "Hyundai Rotem",
-      "price": "₩71,500",
-      "dod": 2.1,
-      "mom": 25.2,
-      "ytdReturn": -62.9,
+      "price": "₩72,900",
+      "dod": 2.0,
+      "mom": 21.1,
+      "ytdReturn": -62.2,
       "weekHigh52": 282000.0,
       "weekLow52": 56700.0,
       "sector": "kr-defense"
@@ -579,10 +579,10 @@
     {
       "ticker": "BA.L",
       "name": "BAE Systems",
-      "price": "£2,133",
-      "dod": -0.7,
-      "mom": 17.2,
-      "ytdReturn": 21.6,
+      "price": "£2,147",
+      "dod": 0.5,
+      "mom": 15.7,
+      "ytdReturn": 22.4,
       "weekHigh52": 2360.0,
       "weekLow52": 1529.0,
       "sector": "defense"
@@ -590,10 +590,10 @@
     {
       "ticker": "LDOF.MI",
       "name": "Leonardo",
-      "price": "€59.83",
+      "price": "€60.73",
       "dod": 0.4,
-      "mom": 23.3,
-      "ytdReturn": 18.2,
+      "mom": 23.4,
+      "ytdReturn": 20.0,
       "weekHigh52": 66.26,
       "weekLow52": 44.25,
       "sector": "defense"
@@ -601,10 +601,10 @@
     {
       "ticker": "BTC-USD",
       "name": "Bitcoin",
-      "price": "$45,176",
-      "dod": 0.4,
-      "mom": -24.2,
-      "ytdReturn": -49.1,
+      "price": "$47,204",
+      "dod": -1.6,
+      "mom": -19.8,
+      "ytdReturn": -46.8,
       "weekHigh52": 97860.6,
       "weekLow52": 40863.93,
       "sector": "crypto"
@@ -612,10 +612,10 @@
     {
       "ticker": "ETH-USD",
       "name": "Ethereum",
-      "price": "$1,464",
-      "dod": -1.4,
-      "mom": -11.8,
-      "ytdReturn": -51.2,
+      "price": "$1,520",
+      "dod": -1.5,
+      "mom": -7.5,
+      "ytdReturn": -49.3,
       "weekHigh52": 3397.9,
       "weekLow52": 1245.52,
       "sector": "crypto"
@@ -623,10 +623,10 @@
     {
       "ticker": "IBIT",
       "name": "iShares Bitcoin Trust",
-      "price": "$25.27",
-      "dod": -2.1,
-      "mom": -28.0,
-      "ytdReturn": -50.4,
+      "price": "$26.59",
+      "dod": 5.2,
+      "mom": NaN,
+      "ytdReturn": NaN,
       "weekHigh52": 55.6,
       "weekLow52": 24.02,
       "sector": "crypto"
@@ -634,10 +634,10 @@
     {
       "ticker": "PPA",
       "name": "Invesco Aerospace & Defense",
-      "price": "$167",
-      "dod": 1.9,
-      "mom": 10.2,
-      "ytdReturn": 3.8,
+      "price": "$166",
+      "dod": -0.4,
+      "mom": NaN,
+      "ytdReturn": NaN,
       "weekHigh52": 186.3,
       "weekLow52": 146.02,
       "sector": "defense"
@@ -645,10 +645,10 @@
     {
       "ticker": "047810.KS",
       "name": "Korea Aerospace Industries",
-      "price": "₩106,500",
-      "dod": 6.9,
-      "mom": 14.4,
-      "ytdReturn": -8.6,
+      "price": "₩109,400",
+      "dod": 2.7,
+      "mom": 9.6,
+      "ytdReturn": -6.1,
       "weekHigh52": 215500.0,
       "weekLow52": 93100.0,
       "sector": "kr-defense"
@@ -656,10 +656,10 @@
     {
       "ticker": "103140.KS",
       "name": "Poongsan",
-      "price": "₩54,400",
-      "dod": 1.9,
-      "mom": 23.9,
-      "ytdReturn": -48.0,
+      "price": "₩55,100",
+      "dod": 1.3,
+      "mom": 19.7,
+      "ytdReturn": -47.4,
       "weekHigh52": 159200.0,
       "weekLow52": 43400.0,
       "sector": "kr-defense"
@@ -667,10 +667,10 @@
     {
       "ticker": "329180.KS",
       "name": "HD Hyundai Heavy Industries",
-      "price": "₩280,000",
-      "dod": 1.4,
-      "mom": 17.4,
-      "ytdReturn": -43.4,
+      "price": "₩282,500",
+      "dod": 0.9,
+      "mom": 12.8,
+      "ytdReturn": -42.9,
       "weekHigh52": 765000.0,
       "weekLow52": 235500.0,
       "sector": "kr-defense"
@@ -678,10 +678,10 @@
     {
       "ticker": "272210.KS",
       "name": "Hanwha Systems",
-      "price": "₩71,600",
-      "dod": 0.1,
-      "mom": 61.3,
-      "ytdReturn": 30.0,
+      "price": "₩70,900",
+      "dod": -1.0,
+      "mom": 48.3,
+      "ytdReturn": 28.7,
       "weekHigh52": 184000.0,
       "weekLow52": 43700.0,
       "sector": "kr-defense"
@@ -689,10 +689,10 @@
     {
       "ticker": "042660.KS",
       "name": "Hanwha Ocean",
-      "price": "₩52,000",
-      "dod": 0.0,
-      "mom": 30.3,
-      "ytdReturn": -54.7,
+      "price": "₩52,800",
+      "dod": 1.5,
+      "mom": 22.2,
+      "ytdReturn": -54.0,
       "weekHigh52": 154800.0,
       "weekLow52": 39500.0,
       "sector": "kr-defense"
@@ -700,10 +700,10 @@
     {
       "ticker": "096770.KS",
       "name": "SK Innovation",
-      "price": "₩92,400",
-      "dod": -1.1,
-      "mom": 1.8,
-      "ytdReturn": -7.5,
+      "price": "₩93,700",
+      "dod": 1.4,
+      "mom": 1.7,
+      "ytdReturn": -6.2,
       "weekHigh52": 165400.0,
       "weekLow52": 87700.0,
       "sector": "kr-energy"
@@ -711,10 +711,10 @@
     {
       "ticker": "011200.KS",
       "name": "HMM",
-      "price": "₩23,650",
-      "dod": 1.5,
-      "mom": 11.0,
-      "ytdReturn": 20.7,
+      "price": "₩24,050",
+      "dod": 1.7,
+      "mom": 7.6,
+      "ytdReturn": 22.7,
       "weekHigh52": 25100.0,
       "weekLow52": 17910.0,
       "sector": "kr-shipping"
@@ -722,10 +722,10 @@
     {
       "ticker": "005490.KS",
       "name": "POSCO Holdings",
-      "price": "₩273,500",
-      "dod": 0.0,
-      "mom": 13.7,
-      "ytdReturn": -5.7,
+      "price": "₩279,000",
+      "dod": 2.0,
+      "mom": 10.1,
+      "ytdReturn": -3.8,
       "weekHigh52": 542000.0,
       "weekLow52": 239500.0,
       "sector": "kr-energy"
@@ -733,10 +733,10 @@
     {
       "ticker": "010120.KS",
       "name": "LS Electric",
-      "price": "₩154,000",
-      "dod": -1.7,
-      "mom": 39.7,
-      "ytdReturn": 57.0,
+      "price": "₩155,700",
+      "dod": 1.1,
+      "mom": 27.6,
+      "ytdReturn": 58.7,
       "weekHigh52": 335000.0,
       "weekLow52": 90000.0,
       "sector": "kr-defense"
@@ -744,10 +744,10 @@
     {
       "ticker": "000880.KS",
       "name": "Hanwha",
-      "price": "₩96,700",
-      "dod": 5.6,
-      "mom": 52.3,
-      "ytdReturn": -9.0,
+      "price": "₩98,100",
+      "dod": 1.4,
+      "mom": 43.6,
+      "ytdReturn": -7.7,
       "weekHigh52": 220003.0,
       "weekLow52": 62800.0,
       "sector": "kr-defense"
