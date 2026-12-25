@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T13:05:17.138015+00:00",
+  "generatedAt": "2026-12-25T12:56:52.315026+00:00",
   "conflictCount": 26,
   "conflictsWithImpact": [
     {
@@ -392,10 +392,10 @@
     {
       "ticker": "LMT",
       "name": "Lockheed Martin",
-      "price": "$621",
-      "dod": 0.9,
-      "mom": 9.2,
-      "ytdReturn": 27.9,
+      "price": "$625",
+      "dod": 0.7,
+      "mom": 7.1,
+      "ytdReturn": 28.7,
       "weekHigh52": 692.0,
       "weekLow52": 476.54,
       "sector": "defense"
@@ -403,10 +403,10 @@
     {
       "ticker": "RTX",
       "name": "RTX Corp",
-      "price": "$209",
-      "dod": 1.2,
-      "mom": 7.5,
-      "ytdReturn": 13.5,
+      "price": "$211",
+      "dod": 1.0,
+      "mom": 8.2,
+      "ytdReturn": 14.5,
       "weekHigh52": 226.88,
       "weekLow52": 170.78,
       "sector": "defense"
@@ -425,10 +425,10 @@
     {
       "ticker": "NOC",
       "name": "Northrop Grumman",
-      "price": "$579",
-      "dod": 0.2,
-      "mom": 7.2,
-      "ytdReturn": 0.4,
+      "price": "$582",
+      "dod": 0.6,
+      "mom": 6.2,
+      "ytdReturn": 1.1,
       "weekHigh52": 774.0,
       "weekLow52": 470.06,
       "sector": "defense"
@@ -436,10 +436,10 @@
     {
       "ticker": "ESLT",
       "name": "Elbit Systems",
-      "price": "$844",
-      "dod": -0.3,
-      "mom": 26.2,
-      "ytdReturn": 43.4,
+      "price": "$834",
+      "dod": -1.2,
+      "mom": 26.4,
+      "ytdReturn": 41.6,
       "weekHigh52": 1016.06,
       "weekLow52": 560.58,
       "sector": "defense"
@@ -447,10 +447,10 @@
     {
       "ticker": "ITA",
       "name": "iShares Aerospace & Defense ETF",
-      "price": "$75.31",
-      "dod": 1.3,
-      "mom": 10.1,
-      "ytdReturn": 2.2,
+      "price": "$75.85",
+      "dod": 0.7,
+      "mom": 11.5,
+      "ytdReturn": 2.9,
       "weekHigh52": 85.53,
       "weekLow52": 65.79,
       "sector": "defense"
@@ -458,10 +458,10 @@
     {
       "ticker": "XOM",
       "name": "Exxon Mobil",
-      "price": "$159",
-      "dod": 0.3,
-      "mom": 1.5,
-      "ytdReturn": 33.2,
+      "price": "$160",
+      "dod": 0.6,
+      "mom": 1.2,
+      "ytdReturn": 34.0,
       "weekHigh52": 188.5,
       "weekLow52": 118.27,
       "sector": "energy"
@@ -469,10 +469,10 @@
     {
       "ticker": "CVX",
       "name": "Chevron",
-      "price": "$208",
-      "dod": 0.1,
-      "mom": 1.1,
-      "ytdReturn": 38.6,
+      "price": "$210",
+      "dod": 0.6,
+      "mom": 0.5,
+      "ytdReturn": 39.4,
       "weekHigh52": 236.48,
       "weekLow52": 149.65,
       "sector": "energy"
@@ -480,10 +480,10 @@
     {
       "ticker": "OXY",
       "name": "Occidental Petroleum",
-      "price": "$51.93",
-      "dod": -0.8,
-      "mom": -1.0,
-      "ytdReturn": 24.9,
+      "price": "$52.54",
+      "dod": 1.2,
+      "mom": -1.1,
+      "ytdReturn": 26.4,
       "weekHigh52": 67.45,
       "weekLow52": 39.45,
       "sector": "energy"
@@ -491,21 +491,21 @@
     {
       "ticker": "ZIM",
       "name": "ZIM Shipping",
-      "price": "$33.64",
-      "dod": 0.1,
-      "mom": 20.3,
-      "ytdReturn": 69.9,
-      "weekHigh52": 33.74,
+      "price": "$33.33",
+      "dod": -0.9,
+      "mom": 17.0,
+      "ytdReturn": 68.3,
+      "weekHigh52": 33.82,
       "weekLow52": 20.07,
       "sector": "shipping"
     },
     {
       "ticker": "GLD",
       "name": "SPDR Gold Trust",
-      "price": "$331",
-      "dod": 0.5,
-      "mom": -0.5,
-      "ytdReturn": -16.8,
+      "price": "$332",
+      "dod": 0.3,
+      "mom": 2.1,
+      "ytdReturn": -16.5,
       "weekHigh52": 509.7,
       "weekLow52": 313.96,
       "sector": "commodity"
@@ -513,10 +513,10 @@
     {
       "ticker": "CRWD",
       "name": "CrowdStrike",
-      "price": "$257",
-      "dod": 1.4,
-      "mom": 23.0,
-      "ytdReturn": 126.7,
+      "price": "$260",
+      "dod": 1.0,
+      "mom": 23.1,
+      "ytdReturn": 129.0,
       "weekHigh52": 286.99,
       "weekLow52": 85.68,
       "sector": "cyber"
@@ -524,21 +524,21 @@
     {
       "ticker": "PANW",
       "name": "Palo Alto Networks",
-      "price": "$497",
-      "dod": 0.8,
-      "mom": 40.5,
-      "ytdReturn": 176.9,
-      "weekHigh52": 503.5,
+      "price": "$501",
+      "dod": 0.9,
+      "mom": 41.9,
+      "ytdReturn": 179.3,
+      "weekHigh52": 506.91,
       "weekLow52": 139.57,
       "sector": "cyber"
     },
     {
       "ticker": "AXON",
       "name": "Axon Enterprise",
-      "price": "$424",
-      "dod": -1.9,
-      "mom": 37.8,
-      "ytdReturn": -24.8,
+      "price": "$441",
+      "dod": 3.9,
+      "mom": 38.0,
+      "ytdReturn": -21.8,
       "weekHigh52": 665.07,
       "weekLow52": 289.69,
       "sector": "security"
@@ -601,10 +601,10 @@
     {
       "ticker": "BTC-USD",
       "name": "Bitcoin",
-      "price": "$48,653",
-      "dod": 3.5,
-      "mom": -7.8,
-      "ytdReturn": -45.2,
+      "price": "$50,279",
+      "dod": 2.2,
+      "mom": 10.8,
+      "ytdReturn": -43.3,
       "weekHigh52": 97860.6,
       "weekLow52": 40863.93,
       "sector": "crypto"
@@ -612,10 +612,10 @@
     {
       "ticker": "ETH-USD",
       "name": "Ethereum",
-      "price": "$1,571",
+      "price": "$1,608",
       "dod": 3.1,
-      "mom": -2.5,
-      "ytdReturn": -47.6,
+      "mom": 13.9,
+      "ytdReturn": -46.4,
       "weekHigh52": 3397.9,
       "weekLow52": 1245.52,
       "sector": "crypto"
@@ -623,10 +623,10 @@
     {
       "ticker": "IBIT",
       "name": "iShares Bitcoin Trust",
-      "price": "$26.67",
-      "dod": 0.3,
-      "mom": -23.0,
-      "ytdReturn": -47.6,
+      "price": "$28.10",
+      "dod": 5.4,
+      "mom": -16.8,
+      "ytdReturn": -44.8,
       "weekHigh52": 55.6,
       "weekLow52": 24.02,
       "sector": "crypto"
@@ -634,10 +634,10 @@
     {
       "ticker": "PPA",
       "name": "Invesco Aerospace & Defense",
-      "price": "$167",
-      "dod": 0.8,
-      "mom": 10.3,
-      "ytdReturn": 4.2,
+      "price": "$168",
+      "dod": 0.5,
+      "mom": 11.2,
+      "ytdReturn": 4.8,
       "weekHigh52": 186.3,
       "weekLow52": 146.02,
       "sector": "defense"
