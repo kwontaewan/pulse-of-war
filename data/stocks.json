@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-25",
+  "lastUpdated": "2026-12-26",
   "sectors": [
     {
       "id": "defense",
@@ -202,7 +202,7 @@
       "dod": 0.6,
       "mom": 6.2,
       "yoy": 2.5,
-      "pe": 18.4,
+      "pe": 17.9,
       "dividendYield": 170.0,
       "weekHigh52": 774.0,
       "weekLow52": 470.06,
@@ -234,7 +234,7 @@
       "pe": 57.2,
       "dividendYield": 48.0,
       "weekHigh52": 1016.06,
-      "weekLow52": 560.58,
+      "weekLow52": 569.96,
       "priceNumeric": 833.98,
       "volume": "63K"
     },
@@ -317,10 +317,10 @@
       "dod": 0.6,
       "mom": 0.5,
       "yoy": 44.9,
-      "pe": 15.4,
+      "pe": 15.1,
       "dividendYield": 339.0,
       "weekHigh52": 236.48,
-      "weekLow52": 149.65,
+      "weekLow52": 150.09,
       "priceNumeric": 209.73,
       "volume": "2.1M"
     },
@@ -345,10 +345,10 @@
       "dod": 1.2,
       "mom": -1.1,
       "yoy": 34.4,
-      "pe": 11.5,
+      "pe": 11.7,
       "dividendYield": 213.0,
       "weekHigh52": 67.45,
-      "weekLow52": 39.45,
+      "weekLow52": 39.9,
       "priceNumeric": 52.54,
       "volume": "2.7M"
     },
@@ -604,7 +604,7 @@
       "dod": 0.2,
       "mom": 17.6,
       "yoy": 26.4,
-      "pe": 30.9,
+      "pe": 31.3,
       "dividendYield": 175.0,
       "weekHigh52": 2360.0,
       "weekLow52": 1529.0,
@@ -645,11 +645,11 @@
       "name_ko": "비트코인",
       "sector": "crypto",
       "exchange": "CRYPTO",
-      "ytdReturn": -43.3,
+      "ytdReturn": -44.6,
       "warReturn": 45,
       "warReturnSince": "2022-02",
-      "marketCap": "$1.0T",
-      "price": "$50,279",
+      "marketCap": "$990B",
+      "price": "$49,196",
       "conflicts": [
         "US-Iran",
         "Ukraine"
@@ -658,15 +658,15 @@
       "description_ko": "디지털 금 — 지정학 위기 시 안전자산, 제재 우회 수단",
       "rank": 20,
       "trending": true,
-      "dod": 2.2,
-      "mom": 10.8,
-      "yoy": -42.4,
+      "dod": -1.3,
+      "mom": 14.4,
+      "yoy": -43.6,
       "pe": null,
       "dividendYield": null,
       "weekHigh52": 97860.6,
       "weekLow52": 40863.93,
-      "priceNumeric": 50279.3,
-      "volume": "36B"
+      "priceNumeric": 49196.69,
+      "volume": "20B"
     },
     {
       "ticker": "ETH-USD",
@@ -674,11 +674,11 @@
       "name_ko": "이더리움",
       "sector": "crypto",
       "exchange": "CRYPTO",
-      "ytdReturn": -46.4,
+      "ytdReturn": -47.6,
       "warReturn": 25,
       "warReturnSince": "2022-02",
-      "marketCap": "$197B",
-      "price": "$1,608",
+      "marketCap": "$192B",
+      "price": "$1,571",
       "conflicts": [
         "US-Iran"
       ],
@@ -686,15 +686,15 @@
       "description_ko": "스마트 컨트랙트 플랫폼 — 제재 우회 금융 인프라",
       "rank": 21,
       "trending": false,
-      "dod": 3.1,
-      "mom": 13.9,
-      "yoy": -44.6,
+      "dod": -1.0,
+      "mom": 18.4,
+      "yoy": -46.3,
       "pe": null,
       "dividendYield": null,
       "weekHigh52": 3397.9,
       "weekLow52": 1245.52,
-      "priceNumeric": 1608.62,
-      "volume": "12B"
+      "priceNumeric": 1571.75,
+      "volume": "8B"
     },
     {
       "ticker": "IBIT",
